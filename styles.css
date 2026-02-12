@@ -1,0 +1,88 @@
+body{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  margin:0;
+  background:rgb(21, 0, 255);
+  font-family:Arial;
+}
+
+.top{
+  width:250px;
+  text-align:center;
+}
+
+
+.titulo{
+  background:rgb(91, 177, 91);
+  color:white;
+  padding:30px;
+  font-size:24px;
+  font-weight:bold;
+}
+
+.jugadores{
+  display:flex;
+  height: 120px;
+  font-size: 13px;
+  justify-content:space-around;
+  background:white;
+  color:black;
+  padding:10px;
+}
+
+.jugador{
+  flex: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-right: 2px solid black;
+}
+
+.jugador:last-child {
+    border-right: none;
+}
+
+.circulo{
+  width:60px;
+  height:60px;
+  background:black;
+  border-radius:50%;
+  margin-bottom: auto;
+}
+
+.anio{
+  background:red;
+  color:white;
+  padding:20px;
+  font-size:38px;
+  font-weight:bold;
+}
+
+.campeon{
+  background:#111;
+  color: white;
+  padding:15px;
+  flex-direction: column;
+  align-items: center;
+}
+
+.blanco{
+  width:80%;
+  height:100px;
+  background:white;
+  margin:10px auto;
+  border-radius:25px;
+}
+
+.menu{
+  display:flex;
+  color: white;
+  justify-content:space-around;
+  font-size: 9px;
+  background:rgb(91, 177, 91);
+  padding:10px;
+  font-weight:bold;
+}
